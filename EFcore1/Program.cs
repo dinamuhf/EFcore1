@@ -5,8 +5,7 @@ class Program
     {
          public static async Task Main(string[] args)
         {
-            SQLitePCL.Batteries.Init();
-
+          
             using (var context = new ITIDbContext())
             {
               context.Database.EnsureDeleted();
